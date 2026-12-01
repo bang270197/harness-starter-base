@@ -11,7 +11,7 @@
     },
     {
       "name": "api",
-      "description": "Use this agent for the backend service at ../projects/api — Node · Express · Postgres. Owns endpoints, schema and migrations, auth, business logic, and backend tests. Do NOT use for the Java backend (java-api), the web client (app), the mobile clients (android/ios), the hub, or the board.",
+      "description": "Use this agent for the backend service at ../projects/api — Node · Express · Postgres. Owns endpoints, schema and migrations, auth, business logic, and backend tests. Do NOT use for the game server (game-server), the Java backend (java-api), the web client (app), the mobile clients (android/ios), the hub, or the board.",
       "codex": {
         "model_reasoning_effort": "high",
         "sandbox_mode": "workspace-write"
@@ -19,7 +19,31 @@
     },
     {
       "name": "app",
-      "description": "Use this agent for the web client at ../projects/app — React · Vite · Tailwind. Owns routes, components, client state, and view-level tests. Do NOT use for the backend (api), the mobile clients (android/ios), the hub, or the board.",
+      "description": "Use this agent for the web client at ../projects/app — React · Vite · Tailwind. Owns routes, components, client state, and view-level tests. Do NOT use for the web game client (game), the backend (api), the mobile clients (android/ios), the hub, or the board.",
+      "codex": {
+        "model_reasoning_effort": "high",
+        "sandbox_mode": "workspace-write"
+      }
+    },
+    {
+      "name": "game",
+      "description": "Use this agent for the web game client at ../projects/game — TypeScript · Phaser 3 · Vite. Owns scenes, rendering, input, the local (solo) and online transports, and client tests. It draws and forwards input; it does not write game rules. Do NOT use for game rules (game-core), the game server (game-server), the generic web app (app), the backends (api/java-api), the mobile clients (android/ios), the hub, or the board.",
+      "codex": {
+        "model_reasoning_effort": "high",
+        "sandbox_mode": "workspace-write"
+      }
+    },
+    {
+      "name": "game-core",
+      "description": "Use this agent for the game rules engine at ../projects/game-core — pure deterministic TypeScript (rules, state, seeded RNG, bots, client/server message protocol). Owns GameDefinition implementations per genre and their tests. Do NOT use for drawing or input (game), hosting rooms (game-server), the generic backends (api/java-api), the web app (app), the mobile clients (android/ios), the hub, or the board.",
+      "codex": {
+        "model_reasoning_effort": "high",
+        "sandbox_mode": "workspace-write"
+      }
+    },
+    {
+      "name": "game-server",
+      "description": "Use this agent for the multiplayer game server at ../projects/game-server — Node · TypeScript · Colyseus. Owns rooms, matchmaking, tick loop, reconnection, authoritative validation and server tests. It hosts game-core rules; it does not write them. Do NOT use for game rules (game-core), the game client (game), the generic backends (api/java-api), the web app (app), the mobile clients (android/ios), the hub, or the board.",
       "codex": {
         "model_reasoning_effort": "high",
         "sandbox_mode": "workspace-write"
@@ -35,7 +59,7 @@
     },
     {
       "name": "java-api",
-      "description": "Use this agent for the Java backend service at ../projects/java-api — Java · Spring Boot · Maven · JPA · Postgres. Owns REST controllers, services, repositories, Flyway migrations, security, and backend tests. Do NOT use for the Node backend (api), the web client (app), the mobile clients (android/ios), the hub, or the board.",
+      "description": "Use this agent for the Java backend service at ../projects/java-api — Java · Spring Boot · Maven · JPA · Postgres. Owns REST controllers, services, repositories, Flyway migrations, security, and backend tests. Do NOT use for the game server (game-server), the Node backend (api), the web client (app), the mobile clients (android/ios), the hub, or the board.",
       "codex": {
         "model_reasoning_effort": "high",
         "sandbox_mode": "workspace-write"

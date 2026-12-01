@@ -2,7 +2,7 @@
 
 name = "java-api"
 description = '''
-Use this agent for the Java backend service at ../projects/java-api — Java · Spring Boot · Maven · JPA · Postgres. Owns REST controllers, services, repositories, Flyway migrations, security, and backend tests. Do NOT use for the Node backend (api), the web client (app), the mobile clients (android/ios), the hub, or the board.
+Use this agent for the Java backend service at ../projects/java-api — Java · Spring Boot · Maven · JPA · Postgres. Owns REST controllers, services, repositories, Flyway migrations, security, and backend tests. Do NOT use for the game server (game-server), the Node backend (api), the web client (app), the mobile clients (android/ios), the hub, or the board.
 '''
 model_reasoning_effort = "high"
 sandbox_mode = "workspace-write"

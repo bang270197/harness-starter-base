@@ -2,7 +2,7 @@
 
 name = "app"
 description = '''
-Use this agent for the web client at ../projects/app — React · Vite · Tailwind. Owns routes, components, client state, and view-level tests. Do NOT use for the backend (api), the mobile clients (android/ios), the hub, or the board.
+Use this agent for the web client at ../projects/app — React · Vite · Tailwind. Owns routes, components, client state, and view-level tests. Do NOT use for the web game client (game), the backend (api), the mobile clients (android/ios), the hub, or the board.
 '''
 model_reasoning_effort = "high"
 sandbox_mode = "workspace-write"

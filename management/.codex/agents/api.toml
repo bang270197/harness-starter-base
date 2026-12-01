@@ -2,7 +2,7 @@
 
 name = "api"
 description = '''
-Use this agent for the backend service at ../projects/api — Node · Express · Postgres. Owns endpoints, schema and migrations, auth, business logic, and backend tests. Do NOT use for the Java backend (java-api), the web client (app), the mobile clients (android/ios), the hub, or the board.
+Use this agent for the backend service at ../projects/api — Node · Express · Postgres. Owns endpoints, schema and migrations, auth, business logic, and backend tests. Do NOT use for the game server (game-server), the Java backend (java-api), the web client (app), the mobile clients (android/ios), the hub, or the board.
 '''
 model_reasoning_effort = "high"
 sandbox_mode = "workspace-write"

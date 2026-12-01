@@ -60,6 +60,9 @@ Each sub-project is a **stub** slot you flesh out, carrying its own docs in `<su
 |---|---|---|---|
 | Backend service | `../projects/api` | `api` | Node · Express · Postgres |
 | Backend service (Java) | `../projects/java-api` | `java-api` | Java · Spring Boot · Maven · Postgres |
+| Game rules engine | `../projects/game-core` | `game-core` | TypeScript · pure, deterministic · Vitest |
+| Web game client | `../projects/game` | `game` | TypeScript · Phaser 3 · Vite |
+| Multiplayer game server | `../projects/game-server` | `game-server` | Node · TypeScript · Colyseus |
 | Web client | `../projects/app` | `app` | React · Vite · Tailwind |
 | Android client | `../projects/android` | `android` | Kotlin · Compose · MVVM |
 | iOS client | `../projects/ios` | `ios` | Swift · SwiftUI · async/await |
