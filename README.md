@@ -53,12 +53,12 @@ management/   ← the hub: launch your agent here
   scripts/          sync-agents.mjs — the generator           ┘
   backlog/ bugs/ decisions/   the board
   .claude/ .codex/ .agents/   generated harness config (committed, never hand-edited)
-projects/     ← worked example stubs (api / app / android / ios), each documenting itself
+projects/     ← worked example stubs (api / java-api / app / android / ios), each documenting itself
 ```
 
 Edit a role in `management/agents/`, run `node management/scripts/sync-agents.mjs`, and Claude Code, Codex, and Antigravity all pick it up — `--check` fails the build if they've drifted.
 
-`projects/api`, `projects/app`, `projects/android`, and `projects/ios` are **worked example stubs** — keep them to learn the pattern, or replace them with your own (each as its own repo). Each carries its own `documents/` (architecture, conventions, response-format) — the spec its sub-agent builds against.
+`projects/api`, `projects/java-api`, `projects/app`, `projects/android`, and `projects/ios` are **worked example stubs** — keep them to learn the pattern, or replace them with your own (each as its own repo). Each carries its own `documents/` (architecture, conventions, response-format) — the spec its sub-agent builds against.
 
 ## Graduate to a team board
 
