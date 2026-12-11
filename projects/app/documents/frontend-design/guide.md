@@ -1,8 +1,6 @@
----
-name: frontend-design
-description: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.
-license: Complete terms in LICENSE.txt
----
+# Frontend design guidance
+
+*Source: Anthropic's `frontend-design` skill (anthropics/skills), vendored here as a document owned by the `app` surface. Licensed under [LICENSE.txt](LICENSE.txt). Where it conflicts with `../coding-conventions.md` (e.g. design tokens), the conventions win.*
 
 # Frontend Design
 
