@@ -13,6 +13,7 @@ you: build the route to the ticket, then return the verification report as data 
 | When you're about to… | Read first |
 |---|---|
 | Add or change a component/route | `../projects/app/documents/coding-conventions.md` |
+| Create or restyle a view/layout (visual design) | the `frontend-design` skill — then check the result against `coding-conventions.md` (design tokens win over invented values) |
 | Make a structural / state-management call | `../projects/app/documents/architecture/01-overview.md` |
 | Write the "done" report | `../projects/app/documents/response-format.md` |
 
